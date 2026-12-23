@@ -1,0 +1,7 @@
+HEADER    MADE UP FOR THE TESTS                   
+HETATM    1  O   HOH A   1       0.000   0.000   0.000  1.00 20.00           O  
+HETATM    2  O   HOH A   2       3.000   0.000   0.000  1.00 20.00           O  
+HETATM    3  O   HOH A   3       6.000   0.000   0.000  1.00 20.00           O  
+HETATM    4  O   HOH A   4       9.000   0.000   0.000  1.00 20.00           O  
+HETATM    5  O   HOH A   5      12.000   0.000   0.000  1.00 20.00           O  
+END

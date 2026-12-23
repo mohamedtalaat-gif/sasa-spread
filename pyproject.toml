@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sasa-spread"
+version = "1.0.0"
+description = "Solvent-accessible surface area of PDB and mmCIF files with a stated sampling spread, an exact analytic mode and a named, hashed radius table."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Talaat" }]
+keywords = ["sasa", "solvent-accessible-surface", "pdb", "mmcif", "structural-biology"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "numpy>=1.26",
+  "structure-check @ git+https://github.com/mohamedtalaat-gif/structure-check@1.0.0",
+]
+
+[project.scripts]
+sasa-spread = "sasa_spread.cli:main"
+
+[tool.setuptools]
+packages = ["sasa_spread"]

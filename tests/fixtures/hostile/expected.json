@@ -1,0 +1,174 @@
+{
+ "altloc_refuse.pdb": {
+  "expect": {
+   "code": "altloc-present",
+   "verdict": "refused"
+  },
+  "options": {
+   "altloc": "refuse"
+  }
+ },
+ "coincident_hydrogens.pdb": {
+  "expect": {
+   "code": "atoms-coincide",
+   "verdict": "refused"
+  },
+  "options": {
+   "hydrogens": "keep"
+  }
+ },
+ "far_apart.pdb": {
+  "expect": {
+   "code": null,
+   "verdict": "computed"
+  },
+  "options": {}
+ },
+ "model_missing.pdb": {
+  "expect": {
+   "code": "model-not-found",
+   "verdict": "refused"
+  },
+  "options": {
+   "model": 9
+  }
+ },
+ "no_radius_iron.pdb": {
+  "expect": {
+   "code": "no-radius",
+   "verdict": "refused"
+  },
+  "options": {}
+ },
+ "no_radius_platinum.pdb": {
+  "expect": {
+   "code": "no-radius",
+   "verdict": "refused"
+  },
+  "options": {}
+ },
+ "no_radius_selenium.pdb": {
+  "expect": {
+   "code": "no-radius",
+   "verdict": "refused"
+  },
+  "options": {
+   "radii": "protor"
+  }
+ },
+ "only_hydrogen.pdb": {
+  "expect": {
+   "code": "empty-selection",
+   "verdict": "refused"
+  },
+  "options": {}
+ },
+ "only_water.pdb": {
+  "expect": {
+   "code": "empty-selection",
+   "verdict": "refused"
+  },
+  "options": {}
+ },
+ "refused_binary.pdb": {
+  "expect": {
+   "code": "structure-refused",
+   "verdict": "refused"
+  },
+  "options": {}
+ },
+ "refused_clash.pdb": {
+  "expect": {
+   "code": "structure-refused",
+   "verdict": "refused"
+  },
+  "options": {}
+ },
+ "refused_cr_lf_mix.pdb": {
+  "expect": {
+   "code": "structure-refused",
+   "verdict": "refused"
+  },
+  "options": {}
+ },
+ "refused_empty.pdb": {
+  "expect": {
+   "code": "structure-refused",
+   "verdict": "refused"
+  },
+  "options": {}
+ },
+ "refused_nan_x.pdb": {
+  "expect": {
+   "code": "structure-refused",
+   "verdict": "refused"
+  },
+  "options": {}
+ },
+ "refused_not_a_structure.txt": {
+  "expect": {
+   "code": "structure-refused",
+   "verdict": "refused"
+  },
+  "options": {}
+ },
+ "refused_truncated.pdb": {
+  "expect": {
+   "code": "structure-refused",
+   "verdict": "refused"
+  },
+  "options": {}
+ },
+ "single_atom.pdb": {
+  "expect": {
+   "code": null,
+   "verdict": "computed"
+  },
+  "options": {}
+ },
+ "sphere_inside_sphere.pdb": {
+  "expect": {
+   "code": null,
+   "verdict": "computed"
+  },
+  "options": {
+   "radius": [
+    "ALA:CB=5.0"
+   ]
+  }
+ },
+ "too_many_atoms.pdb": {
+  "expect": {
+   "code": "too-many-atoms",
+   "verdict": "refused"
+  },
+  "options": {
+   "limits": {
+    "max_atoms": 50
+   }
+  }
+ },
+ "too_many_groups.pdb": {
+  "expect": {
+   "code": "too-many-groups",
+   "verdict": "refused"
+  },
+  "options": {
+   "groups": "atom",
+   "limits": {
+    "max_groups": 10
+   }
+  }
+ },
+ "too_much_work.pdb": {
+  "expect": {
+   "code": "too-much-work",
+   "verdict": "refused"
+  },
+  "options": {
+   "limits": {
+    "max_sampled_work": 1000
+   }
+  }
+ }
+}
